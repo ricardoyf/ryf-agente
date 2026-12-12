@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ricardoyf.github.io/ryf-agente/sitemap.xml
